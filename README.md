@@ -135,3 +135,8 @@ Run quick parallel checks across boot/kernel/shell/installer lanes:
 ```
 
 See `docs/install/live-and-partition.md`, `docs/secure-boot/mok-enrollment.md`, and `docs/abi/bootinfo_v2.md`.
+
+## License
+
+Original OpenOS source is available under [Apache License 2.0](LICENSE).
+Third-party dependencies retain their own licenses; see [third-party notices](THIRD_PARTY_NOTICES.md).
